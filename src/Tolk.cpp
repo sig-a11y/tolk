@@ -10,6 +10,7 @@
 #include <list>
 #include "Tolk.h"
 #include "ScreenReaderDriverBOY.h"
+#include "ScreenReaderDriverDSR.h"
 #include "ScreenReaderDriverJAWS.h"
 #include "ScreenReaderDriverNVDA.h"
 #include "ScreenReaderDriverSA.h"
@@ -44,6 +45,7 @@ TOLK_DLL_DECLSPEC void TOLK_CALL Tolk_Load() {
 #endif
   g_screenReaderDrivers.push_back(new ScreenReaderDriverSA());
   g_screenReaderDrivers.push_back(new ScreenReaderDriverZT());
+  g_screenReaderDrivers.push_back(new ScreenReaderDriverDSR());
   if (g_trySAPI)
     g_sapi = new ScreenReaderDriverSAPI();
   g_isLoaded = true;

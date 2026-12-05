@@ -109,6 +109,7 @@ The following table lists the supported screen readers in the order in which the
     SuperNova       Yes      No        No       Yes   No
     System Access   Yes      Yes       No       Yes   Yes
     ZoomText        Yes      No        Yes      Yes   Yes
+    DSR             Yes      Yes       No       Yes   Yes
     SAPI            Yes      No        Yes      Yes   Yes
 
 ### Notes
@@ -126,6 +127,7 @@ Tolk is distributed under the GNU Lesser General Public License version 3 ([LGPL
 Client libraries and headers are distributed under their own license.
 
 * NVDA: [LGPL-2.1](LICENSE-NVDA.txt)
+* DSR: [MIT](LICENSE-DSR.txt)
 
 ### Contributors
 

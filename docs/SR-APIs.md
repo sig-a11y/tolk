@@ -1,6 +1,8 @@
 # Screen Reader APIs
 
 - BoyPCReader: DLL x86/x64
+- DSR: DLL x86/x64
+  - [DSR client API](https://dsr.demirolcen.net/sdk/client-api)
 - JAWS: COM
 - NVDA: DLL x86/x64
 - System Access: DLL x86/x64
