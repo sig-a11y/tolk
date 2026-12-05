@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - SR: Add ZDSR API Support (#1)
 - SR: Add BoyPCReader Support (#17)
+- SR: Add DSR (Demirolcen Screen Reader) Support
 - build,ci: CMake Support, CI Maintenance
   - cmake,ci: Build with CMake and setup Github Action CI (dkager/tolk#19)
   - cmake: Fix cross compiling with mingw on Linux (#2)

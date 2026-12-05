@@ -14,7 +14,8 @@ RFLAGS = /nologo
 SYSLIBS = User32.Lib Ole32.Lib OleAut32.Lib
 
 SOURCES = Tolk.cpp TolkJNI.cpp \
-	ScreenReaderDriverBOY.cpp ScreenReaderDriverJAWS.cpp ScreenReaderDriverNVDA.cpp \
+	ScreenReaderDriverBOY.cpp ScreenReaderDriverDSR.cpp \
+	ScreenReaderDriverJAWS.cpp ScreenReaderDriverNVDA.cpp \
 	ScreenReaderDriverSA.cpp ScreenReaderDriverSNova.cpp \
 	ScreenReaderDriverWE.cpp ScreenReaderDriverZDSR.cpp \
 	ScreenReaderDriverZT.cpp ScreenReaderDriverSAPI.cpp \

@@ -5,6 +5,11 @@
     [BoyCtrl-API (Mirror)][BoyCtrl-API]
   - `BoyCtrl.dll` (32 bit)
   - `BoyCtrl-x64.dll`
+- [DSR (Demirolcen Screen Reader)][DSR]
+  - Doc [DSR client API][DSR-API], from the [DSR SDK][DSR-SDK] (MIT license, see `LICENSE-DSR.txt`)
+  - `x86/dsrControllerClient.dll`
+  - `x64/dsrControllerClient.dll`
+  - The 32-bit and 64-bit DLLs have the same name.
 - [SuperNova][SuperNova]
   - Doc [SuperNova API][SuperNova-API]
   - `dolapi32.dll`
@@ -28,6 +33,9 @@
 [BoyPCReader]: http://www.bjbyhd.com/Byyt
 [Boy-API]: http://sd.bjbyhd.com/post/40
 [BoyCtrl-API]: https://github.com/sig-a11y/BoyCtrl-API
+[DSR]: https://dsr.demirolcen.net/
+[DSR-API]: https://dsr.demirolcen.net/sdk/client-api
+[DSR-SDK]: https://dsr.demirolcen.net/sdk
 [SuperNova]: https://yourdolphin.com/SuperNova
 [SuperNova-API]: https://yourdolphin.com/Developer-Services
 [NVDA]: https://github.com/nvaccess/nvda

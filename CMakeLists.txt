@@ -70,6 +70,7 @@ endif(TOLK_WITH_DOENET AND RC_EXECUTABLE)
 add_library(Tolk SHARED src/Tolk.cpp src/Tolk.h src/TolkVersion.h src/TolkJNI.cpp
   src/ScreenReaderDriver.h src/Tolk.rc
   src/ScreenReaderDriverBOY.cpp src/ScreenReaderDriverBOY.h
+  src/ScreenReaderDriverDSR.cpp src/ScreenReaderDriverDSR.h
   src/ScreenReaderDriverJAWS.cpp src/ScreenReaderDriverJAWS.h
   src/ScreenReaderDriverNVDA.cpp src/ScreenReaderDriverNVDA.h
   src/ScreenReaderDriverSA.cpp src/ScreenReaderDriverSA.h
@@ -92,7 +93,7 @@ endif()
 # add README
 install (FILES docs/README.md DESTINATION docs)
 # add LICENSE
-install (FILES LICENSE.txt LICENSE-NVDA.txt DESTINATION license)
+install (FILES LICENSE.txt LICENSE-NVDA.txt LICENSE-DSR.txt DESTINATION license)
 # add Binay DLL
 install (TARGETS Tolk DESTINATION lib)
 # Install PDB files for Debug builds
@@ -104,8 +105,10 @@ if (${CMAKE_GENERATOR_PLATFORM} MATCHES "x64")
   install (FILES libs/x64/nvdaControllerClient64.dll libs/x64/SAAPI64.dll DESTINATION lib)
   install (FILES libs/x64/BoyCtrl-x64.dll DESTINATION lib)
   install (FILES libs/x64/ZDSRAPI_x64.dll libs/x64/ZDSRAPI.ini DESTINATION lib)
+  install (FILES libs/x64/dsrControllerClient.dll DESTINATION lib)
 else()
   install (FILES libs/x86/dolapi32.dll libs/x86/nvdaControllerClient32.dll libs/x86/SAAPI32.dll DESTINATION lib)
   install (FILES libs/x86/BoyCtrl.dll DESTINATION lib)
   install (FILES libs/x86/ZDSRAPI.dll libs/x64/ZDSRAPI.ini DESTINATION lib)
+  install (FILES libs/x86/dsrControllerClient.dll DESTINATION lib)
 endif()
